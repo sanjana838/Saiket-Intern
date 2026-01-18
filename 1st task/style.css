@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.home-section {
+    background-color: #f0f4ff;
+    padding: 100px 0;
+}
+
+.project-box {
+    border: 1px solid #ddd;
+    padding: 20px;
+    height: 100%;
+    background-color: #ffffff;
+}
+
+.project-box:hover {
+    background-color: #f8f9fa;
+}
+
+.contact-section {
+    background-color: #eef2f3;
+    padding: 60px 0;
+}
